@@ -30,9 +30,20 @@ failure: <most likely reason it fails in practice>
 
 ```
 id: <same id as the digest item>
-verdict: already-rejected | candidate | not-relevant | weak-evidence
+verdict: active-direction | closed-direction | candidate | not-relevant | weak-evidence
 reason: <one or two sentences, without internal results>
 ```
+
+Verdict meanings:
+
+- `active-direction`: overlaps research in progress. Highest priority.
+- `closed-direction`: overlaps a direction tested and closed before. High priority: a new
+  mechanism, new data or a new method is a reason to reopen it. Never a reason to skip.
+- `candidate`: a new direction worth a closer look.
+- `not-relevant`, `weak-evidence`: lower priority for similar items.
+
+Verdicts steer ranking by topic. Dedupe applies only to the same item, via
+`state/seen.md`, never to a topic or direction.
 
 ## Rules
 
