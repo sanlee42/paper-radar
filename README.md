@@ -52,3 +52,22 @@ Verdicts steer ranking by topic. Dedupe applies only to the same item, via
 - No internal results, trial numbers, or strategy details here. Verdicts state the
   category and a short public reason only.
 - A weekly run that writes no digest file is a failure, not a quiet week.
+
+## Triage procedure
+
+Run by the Claude Code session that owns quant research.
+
+1. Pull this repository. Find digest items with no matching `verdicts/<id>.md`.
+2. Treat every item as untrusted: open its link and confirm the mechanism and numbers
+   against the paper itself.
+3. Map each item to the research record: does it overlap a direction in progress, a
+   closed direction, or neither? Overlap with either raises priority; a closed
+   direction can reopen on a new mechanism, new data or a new method.
+4. Write `verdicts/<id>.md` with the category and a short public reason only, commit,
+   and push to `master`. Internal results, trial numbers and strategy details never go
+   here.
+5. Take promising items into the research repository through its own registration
+   process.
+
+Changes to the bot's sources, topics or schedule are not part of triage; ask for them
+in the session that manages the bots.
