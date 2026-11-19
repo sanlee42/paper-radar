@@ -69,5 +69,17 @@ Run by the Claude Code session that owns quant research.
 5. Take promising items into the research repository through its own registration
    process.
 
-Changes to the bot's sources, topics or schedule are not part of triage; ask for them
-in the session that manages the bots.
+## Adjusting the bot
+
+The bot is a Grok Bot on xAI's cloud that runs every Monday, covers only items published
+since its last run, and ranks topics with active-direction and closed-direction verdicts first.
+
+To change what it watches, how it ranks or when it runs, send it a message:
+
+```
+~/.config/radar/send.sh paper <message-file>
+```
+
+The script reads the webhook URL and key from `~/.config/radar/paper.env`; never print
+or commit that file. A `200` reply only means the run started. Ask the bot to log each
+change in `state/changes.md`; its commit, usually within a minute, confirms it.
