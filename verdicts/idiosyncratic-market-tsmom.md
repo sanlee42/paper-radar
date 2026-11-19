@@ -1,3 +1,3 @@
 id: idiosyncratic-market-tsmom
-verdict: not-relevant
-reason: Needs commercial futures data; the target universe is crypto perpetuals, where trend has been studied extensively.
+verdict: active-direction
+reason: The per-market nonlinear response to volatility-adjusted trend is a mechanism that can transfer to crypto trend work; the futures data itself is not needed.

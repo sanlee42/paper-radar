@@ -1,3 +1,3 @@
 id: global-seasonality-factor
-verdict: already-rejected
-reason: Calendar seasonality, including turn-of-month and intraday clock effects, was already tested on crypto perpetuals.
+verdict: closed-direction
+reason: Calendar seasonality was tested on crypto perpetuals before; slower seasonal horizons and per-market nonlinear fits differ from that test.

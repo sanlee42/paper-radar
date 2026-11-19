@@ -1,3 +1,3 @@
 id: common-volatility-dynamics
-verdict: weak-evidence
-reason: No trading costs, and equity-only commercial data.
+verdict: active-direction
+reason: Pooled volatility dynamics bear on volatility scaling; the paper reports no trading costs.
