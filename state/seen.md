@@ -14,3 +14,8 @@ equity-bond-diversification-tail | 2026-11-19 | https://arxiv.org/abs/2611.21897
 closed-market-stock-perps | 2026-11-23 | https://blog.aperiodic.io/p/closed-market-stock-perps
 path-independent-adl-rules | 2026-11-23 | https://arxiv.org/abs/2611.26623
 trading-before-committed-rebalance | 2026-11-23 | https://arxiv.org/abs/2611.25762
+crypto-perps-price-anthropic | 2026-11-30 | https://blog.aperiodic.io/p/how-well-did-crypto-perps-price-anthropic
+pairing-bias-graph-markets | 2026-11-30 | https://arxiv.org/abs/2611.41622
+fitting-blunt-instrument-weights | 2026-11-30 | https://qoppac.blogspot.com/2026/11/fitting-blunt-instrument-weights.html
+introducing-true-backtesting | 2026-11-30 | https://qoppac.blogspot.com/2026/11/introducing-true-backtesting.html
+order-book-imbalance-crypto-perps | 2026-11-30 | https://blog.aperiodic.io/p/order-book-imbalance-explained
