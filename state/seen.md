@@ -19,3 +19,8 @@ pairing-bias-graph-markets | 2026-11-30 | https://arxiv.org/abs/2611.41622
 fitting-blunt-instrument-weights | 2026-11-30 | https://qoppac.blogspot.com/2026/11/fitting-blunt-instrument-weights.html
 introducing-true-backtesting | 2026-11-30 | https://qoppac.blogspot.com/2026/11/introducing-true-backtesting.html
 order-book-imbalance-crypto-perps | 2026-11-30 | https://blog.aperiodic.io/p/order-book-imbalance-explained
+options-flow-crypto-etf-weekend | 2026-12-07 | https://arxiv.org/abs/2612.02319
+consensus-trap-llm-crowding | 2026-12-07 | https://arxiv.org/abs/2612.05866
+frozen-models-hourly-bitcoin | 2026-12-07 | https://arxiv.org/abs/2612.03609
+contract-rolls-futures-forecasts | 2026-12-07 | https://arxiv.org/abs/2612.04031
+ta-scripts-preregistration | 2026-12-07 | https://arxiv.org/abs/2612.02302
