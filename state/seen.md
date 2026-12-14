@@ -24,3 +24,9 @@ consensus-trap-llm-crowding | 2026-12-07 | https://arxiv.org/abs/2612.05866
 frozen-models-hourly-bitcoin | 2026-12-07 | https://arxiv.org/abs/2612.03609
 contract-rolls-futures-forecasts | 2026-12-07 | https://arxiv.org/abs/2612.04031
 ta-scripts-preregistration | 2026-12-07 | https://arxiv.org/abs/2612.02302
+risk-budget-metric-choice | 2026-12-14 | https://arxiv.org/abs/2612.08778
+ethena-mint-redemption-crowding | 2026-12-14 | https://arxiv.org/abs/2612.11941
+crypto-liquidity-foundation-models | 2026-12-14 | https://blog.aperiodic.io/p/forecasting-crypto-liquidity-benchmark
+adverse-selection-fill-timing | 2026-12-14 | https://arxiv.org/abs/2612.12087
+backtest-performance-as-path | 2026-12-14 | https://arxiv.org/abs/2612.13072
+gove2e-tilt-governance | 2026-12-14 | https://arxiv.org/abs/2612.12578
